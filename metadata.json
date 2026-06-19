@@ -1,0 +1,6 @@
+{
+  "name": "Teen Pulse",
+  "description": "All-in-One GlowUp, Study & Aesthetic Hub with a Pomodoro timer, Skincare routine tracker, quick journal notes, mood activity calendar, and a simulated ambient Lo-Fi musical widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
